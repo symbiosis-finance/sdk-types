@@ -1,7 +1,7 @@
 import { describe, expect, expectTypeOf, it } from 'vitest'
 
+import type { EvmAddress } from '../addresses'
 import { ChainId } from '../constants'
-import type { Address } from '../crosschain/types'
 import { Deployment, type DeployedChain } from '../crosschain/deployment'
 import { InputError } from '../errors'
 import type { DeployedToken } from '../crosschain/deployedToken'
@@ -9,6 +9,7 @@ import { TokenAmount } from './fractions'
 import { getChainById } from './chainList'
 import type { Chain } from './chain'
 import { Token } from './token'
+import { TON_FRIENDLY } from '../testing/addresses.fixture'
 
 const USDC = {
     chainId: ChainId.ETH_MAINNET,
@@ -16,6 +17,12 @@ const USDC = {
     decimals: 6,
 } as const
 const ethereum = Deployment.named('mainnet').chain(ChainId.ETH_MAINNET)
+const TON_USDT = {
+    address: '0x9328Eb759596C38a25f59028B146Fecdc3621Dfe',
+    decimals: 6,
+    attributes: { ton: TON_FRIENDLY },
+} as const
+const tonChain = Deployment.named('mainnet').chain(ChainId.TON_MAINNET)
 
 // The types are checked by tsc; each test also checks the value they describe.
 describe('a token knows its chain', () => {
@@ -89,7 +96,35 @@ describe('a token of a chain sdk-types does not know', () => {
     })
 
     it('errors on an address that is not 0x', () => {
-        // Raw input that no address type admits.
-        expect(() => new Token({ ...unknown, address: 'not an address' as Address })).toThrow(InputError)
+        expect(() => new Token({ ...unknown, address: 'not an address' })).toThrow(InputError)
+    })
+})
+
+describe("a token's EVM contract", () => {
+    it('is its address, typed, when it has one', () => {
+        const usdc = new Token(ethereum, USDC)
+        expectTypeOf(usdc.evmContract).toEqualTypeOf<EvmAddress | undefined>()
+        expect(usdc.evmContract).toBe(USDC.address)
+    })
+
+    it("is undefined for the chain's gas token", () => {
+        expect(ethereum.gasToken.evmContract).toBeUndefined()
+    })
+})
+
+describe("a token's attributes", () => {
+    it('are parsed when the token is built, and a bad one errors with InputError', () => {
+        const usdt = new Token(tonChain, TON_USDT)
+        expect(usdt.tonContract).toMatch(/^0:[0-9a-f]{64}$/)
+        expect(() => new Token(tonChain, { ...TON_USDT, attributes: { ton: TON_FRIENDLY.slice(1) } })).toThrow(
+            new InputError(`${TON_FRIENDLY.slice(1)} is not a valid address.`)
+        )
+    })
+})
+
+describe('Token.tonAddress (deprecated)', () => {
+    it('gives the bounceable user-friendly form, as 0.1 did', () => {
+        const usdt = new Token(tonChain, TON_USDT)
+        expect(usdt.tonAddress).toBe(TON_FRIENDLY)
     })
 })

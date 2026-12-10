@@ -1,3 +1,7 @@
+/**
+ * A Tron contract call that the API sends to a client. Both of its addresses are in base58, which is the form that
+ * TronWeb's triggerSmartContract takes (README, "Addresses").
+ */
 export interface TronTransactionData {
     chain_id: number
     call_value: string
