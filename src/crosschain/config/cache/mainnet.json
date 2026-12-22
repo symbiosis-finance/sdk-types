@@ -1,166 +1,4 @@
 {
-    "omniPools": [
-        {
-            "chainId": 13863860,
-            "address": "0xC3255E317481B95A3e61844c274dE8BAF8eDF397",
-            "oracle": "0xbBFb7cb70f84fb6fE1Cb13e42A0B71EFDe769428",
-            "generalPurpose": true,
-            "coinGeckoId": "usd-coin",
-            "tokens": [
-                { "index": 0, "address": "0xFAEb87361cB1925aFdd1967BD896F0c8FeacB890" },
-                { "index": 3, "address": "0xAf11A323741fc0670a6De095794f61eE9c52B622" },
-                { "index": 4, "address": "0xc12670ddC913eC6d551afc8cDf186B9E4eBAa832" },
-                { "index": 5, "address": "0x076Cb7BEee7D1507DE7B964c29cbC849acaD5022" },
-                { "index": 6, "address": "0x1Ac827DBaA75b2Ac5c32b746748B73a0f7B0aF7E" },
-                { "index": 8, "address": "0xf17b21B78C1422afaC2cA88886463b4C28d3D520" },
-                { "index": 11, "address": "0xc317169a336b484f65B0AB4A794bBe66a7491E83" },
-                { "index": 12, "address": "0xD67c69aBAE457729fE2c03649A7F83a2DD8eb885" },
-                { "index": 13, "address": "0xf87516b6665553D700E67a158d68bc627408Dc08" },
-                { "index": 15, "address": "0xFBe80e8C3FbFf0bC314b33d1C6185230aC319309" },
-                { "index": 16, "address": "0x6e8AE8b7735Ff7eb4145Ad881087Dc14fB494d45" },
-                { "index": 17, "address": "0x66281EE570B0E59715eEb198C0921b0728459d09" },
-                { "index": 18, "address": "0x4e7498c4db259065b73d21c81A5b41cadbEc7d4D" },
-                { "index": 19, "address": "0x23A8a10664068012C5046F32925083B5aC25aAc3" },
-                { "index": 20, "address": "0x55519D93513dD0271dd041CEe49389a1A6c7e881" },
-                { "index": 27, "address": "0xB84f68Bfa9Ba0d1Ab8C6Ffe7429951629eC9ed1c" },
-                { "index": 30, "address": "0x8D8Ce7Bf0C7f7a368Bb92087Fc9D474d2DffC072" },
-                { "index": 31, "address": "0x9D3Dbda42C15de4cF60aD3Eec78A0AA239399b1e" },
-                { "index": 33, "address": "0xcfe415238cb13029B9D574BdF635D7d7D6571e63" },
-                { "index": 35, "address": "0x7a4CC805464b69C077daBadD48841E91134B988D" },
-                { "index": 36, "address": "0x95716Ec1002Cd8999169febfCD41D647E5c2FFFf" },
-                { "index": 38, "address": "0xEB24dCb196ac5B93E1600e2dE66d07Eec13Ed243" },
-                { "index": 39, "address": "0x872b42a47519Fb1d39c2a1bf98151B85E7F73bD4" },
-                { "index": 40, "address": "0xCB4d1Cd7b9f8ff6Cf54e15eb5079EdF1587c2857" },
-                { "index": 41, "address": "0x6aa3dE76db338d04c085c4244DB6B77C0bB84C38" },
-                { "index": 42, "address": "0x55E9FF41d01bc1758C5bA6A337DCB9c34c6d1d4F" },
-                { "index": 43, "address": "0x92F6190cd4e84E7e452e69AbE51B6537b88a34E1" },
-                { "index": 44, "address": "0x35100B172df3D77cA2749EC11B7e43273857052F" },
-                { "index": 45, "address": "0xD6A8A2FD654C748FEa5A7F83426D4b671d87266e" },
-                { "index": 46, "address": "0x6342489446e71E9e66dEb7423e2BD7cb7b74Fa80" }
-            ]
-        },
-        {
-            "chainId": 13863860,
-            "address": "0x2d877Fe148dBCB056Bf71ED5232E8d580195c0f1",
-            "oracle": "0x61ab82B6Cfe17E8b242E024DE7Fc936c10e35327",
-            "generalPurpose": true,
-            "coinGeckoId": "weth",
-            "tokens": [
-                { "index": 0, "address": "0xce5CaFcf82fDb326e03378750c272efabAfb1D7f" },
-                { "index": 2, "address": "0xb8d63Ff43B72C481c8cCD77d5c03092B63C81B34" },
-                { "index": 3, "address": "0xb1691B61e8369B79e4d9fd6deC55AC31E34009ba" },
-                { "index": 4, "address": "0x3c4454B723C0144f9E30eF7cc2F419cc88051D45" },
-                { "index": 5, "address": "0x7a74C122831E1221b32162569f95Ff1d01e099dE" },
-                { "index": 7, "address": "0x7477490b64b64d9d014D4003AfB053cBf62689e1" },
-                { "index": 8, "address": "0x840531DA82E31B4Ff535Bc8F3A16f6f0C48B3861" },
-                { "index": 9, "address": "0x0C16952C588f859e797C7c9497304db0F5239c51" },
-                { "index": 10, "address": "0x7B7aD875f336ffD27A3872b243c025E60A028732" },
-                { "index": 11, "address": "0x7792FC1975f324fd3A4Cc4Ca8186087D73ffB9fc" },
-                { "index": 12, "address": "0x4C9edbc90e9006ac909ae7090C51c69ddE1B7C3b" },
-                { "index": 13, "address": "0x7520d0D46D2027745E3837103E9Eb2bb372A869D" },
-                { "index": 14, "address": "0xE7671eC0E57322D254159e0595c2F6b179038203" },
-                { "index": 17, "address": "0xf834AD6385c3CfACee18593BBdE4E65A0f29ea32" },
-                { "index": 18, "address": "0xBe535CC7270864e30851578ca0A24AA15795d35C" },
-                { "index": 19, "address": "0x9F2f60BaDE978BbEA32E4e2f282C86C0c2874fF5" },
-                { "index": 21, "address": "0x97B1c455D59373059f8fa92DEa00e7399FF3F5cC" },
-                { "index": 22, "address": "0x3c210C8b287CFdbc71c1CcF06Ee84c7926276835" },
-                { "index": 23, "address": "0x73Bbd1031ac1265eb1b2Db33372d58444B6F63e3" },
-                { "index": 24, "address": "0x3BbdE4396811f8643A3C1e98fb4CFFC74Ae01FB0" },
-                { "index": 25, "address": "0xCE1b5b011ec7Ae1A410FEf94b0A721CDbE990f8e" },
-                { "index": 26, "address": "0x3D0c6c3F1fC9A8a434f2e9f35Eaf04FEACd959ED" },
-                { "index": 28, "address": "0x3D20098E8Ed873E04f19731d96AaafFA2aC2e760" },
-                { "index": 29, "address": "0xa39662Fc62B20E07F367BA033c8A760e38bf6f31" }
-            ]
-        },
-        {
-            "chainId": 13863860,
-            "address": "0xBf084Ee3E5C73129167167Bd5DB9FE8513d8F7e0",
-            "oracle": "0x597282d7F75Cf34450395D92a087C71F597024f5",
-            "generalPurpose": false,
-            "coinGeckoId": "bitcoin",
-            "tokens": [
-                { "index": 1, "address": "0x62107978F7942650e1d78598c32228D1f4885a30" },
-                { "index": 3, "address": "0x4d58c7C43F16D7E562030DC6f7fBebC5C59c3430" },
-                { "index": 4, "address": "0x25BaD96fc7c70d1A22F99bC768db8f2B6fbfDa92" },
-                { "index": 7, "address": "0xae0d8173B888757889Ba125A7f0b43CA30DF98dC" }
-            ]
-        },
-        {
-            "chainId": 13863860,
-            "address": "0x20C54Cc697329333fe00DeD49C7dCA8c83dcE65b",
-            "oracle": "0xDC636B062AB02C51b79cFaA6C5De7B7fFeAc2717",
-            "generalPurpose": false,
-            "coinGeckoId": "g-token",
-            "tokens": [
-                { "index": 0, "address": "0x5e92d4082027aCE6202049D3c1C2607DE137F942" },
-                { "index": 1, "address": "0xe83427C242897B98441aCE3DFab8A549039B9cba" },
-                { "index": 3, "address": "0x47FFc26a7A452df343F68Cc1A66353a2e8541AC0" }
-            ]
-        },
-        {
-            "chainId": 13863860,
-            "address": "0x095B362957B3E3638AE1eb7A957f392cD3Dc3c7C",
-            "oracle": "0xCCc50a096E3078508FCb14Ac0B4DF3330C32BD96",
-            "generalPurpose": false,
-            "coinGeckoId": "binancecoin",
-            "tokens": [
-                { "index": 0, "address": "0x1b93c5FFd926F84F48F31d19AB88E6FD0B5acF19" },
-                { "index": 1, "address": "0x59D786c1eC521E522Dbd33753Ef984eF2232F4d2" }
-            ]
-        },
-        {
-            "chainId": 13863860,
-            "address": "0x3E6A3EbbC9D88ACC192221797ad90BF72d391778",
-            "oracle": "0xf02bBC9de6e443eFDf3FC41851529C2c3B9E5e0C",
-            "generalPurpose": false,
-            "coinGeckoId": "symbiosis-finance",
-            "tokens": [
-                { "index": 0, "address": "0xcd7C056b39DdFB568E451923ABEDb9B6a7Aeb885" },
-                { "index": 1, "address": "0xB0424444f1C5Ab2D7A1cbd422cBE1CA0cF425aE4" },
-                { "index": 2, "address": "0xd747F3c877Eb2736c06DD9A852480058A24e01Ce" },
-                { "index": 3, "address": "0x05157cbb1BB7bF1F982F72acCC97DCB22214fA1B" },
-                { "index": 4, "address": "0x923db084ce63aBbc581b5c9b3b0DA1c40B10d387" },
-                { "index": 5, "address": "0xD1E42b4Fdd2559e93B761c51Bb8ce644a688a78b" },
-                { "index": 6, "address": "0xd8db4fb1fEf63045A443202d506Bcf30ef404160" },
-                { "index": 7, "address": "0x3D4c7c187105621a7DC9834E79eb84bd949a8C29" }
-            ]
-        },
-        {
-            "chainId": 13863860,
-            "address": "0x0b01139C59D6bc2C8323FDbb4824e4aa5Ff4DE7C",
-            "oracle": "0x258EF63a81bade0c31c7C4ae75d2CD5332034bEE",
-            "generalPurpose": false,
-            "coinGeckoId": "apecoin",
-            "tokens": [
-                { "index": 0, "address": "0x844E02f164Ac1AB59493867a4e07BbB7b2C78f97" },
-                { "index": 1, "address": "0x3a0aB171629c940797777c9dC9691C09130F7d55" },
-                { "index": 2, "address": "0xcF463CaF51b2e30b2d253b5F10FE533C17B80331" },
-                { "index": 3, "address": "0xd288E185671ac16ad23834e3344760AeF91b3fC2" }
-            ]
-        },
-        {
-            "chainId": 13863860,
-            "address": "0xd40750043100501ea75cAc2386f23Bcf7554cB9A",
-            "oracle": "0x3930C108ae8e85aAdc0d833D2096b8778eaf4432",
-            "generalPurpose": false,
-            "coinGeckoId": "evaa-protocol",
-            "tokens": [
-                { "index": 0, "address": "0x6259bd4433f5461D4CCAbf3067DF4e7e7914a89d" },
-                { "index": 1, "address": "0x2F67Edc00CA81F4D087a1f2D041428aF6c691630" }
-            ]
-        },
-        {
-            "chainId": 13863860,
-            "address": "0x8dce34d21b3AAFEBE9BBd37bf2db32BD846Cee09",
-            "oracle": "0x4e74BC0013C04977c61fba1342aE87A97A6C32a4",
-            "generalPurpose": false,
-            "coinGeckoId": "dropee",
-            "tokens": [
-                { "index": 0, "address": "0x6243B6d8F0D20170c32a3a9B83Af8C0cDCEEf0Fa" },
-                { "index": 1, "address": "0xbf39948308153dEcD9AC80E13475C203122E5BB6" }
-            ]
-        }
-    ],
     "tokens": [
         {
             "chainId": 1,
@@ -708,14 +546,6 @@
         },
         {
             "chainId": 13863860,
-            "address": "0x8D8Ce7Bf0C7f7a368Bb92087Fc9D474d2DffC072",
-            "name": "Synthetic USDT From TON",
-            "symbol": "sUSDT",
-            "chainFromId": 85918,
-            "original": { "address": "0x9328Eb759596C38a25f59028B146Fecdc3621Dfe" }
-        },
-        {
-            "chainId": 13863860,
             "address": "0x2F67Edc00CA81F4D087a1f2D041428aF6c691630",
             "name": "Synthetic EVAA From TON",
             "symbol": "sEVAA",
@@ -931,22 +761,6 @@
             "original": { "address": "0xB6CEceAB302E2E4948951eE7843FC24E92933061" }
         },
         {
-            "chainId": 13863860,
-            "address": "0xd747F3c877Eb2736c06DD9A852480058A24e01Ce",
-            "name": "Synthetic SIS token from Binance",
-            "symbol": "sSIS",
-            "chainFromId": 56,
-            "original": { "address": "0xF98b660AdF2ed7d9d9D9dAACC2fb0CAce4F21835", "chainFromId": 1 }
-        },
-        {
-            "chainId": 13863860,
-            "address": "0x66281EE570B0E59715eEb198C0921b0728459d09",
-            "name": "Synthetic syUSDC From Telos",
-            "symbol": "sUSDC",
-            "chainFromId": 40,
-            "original": { "address": "0xe6E5f3d264117E030C21920356641DbD5B3d660c", "chainFromId": 1 }
-        },
-        {
             "chainId": 8453,
             "address": "0x5c97D726bf5130AE15408cE32bc764e458320D2f",
             "name": "Quai Network",
@@ -969,6 +783,167 @@
             "symbol": "symBTC",
             "chainFromId": 3652501241,
             "original": { "address": "0xCa6d9dBE7B03CebdFBA6ae596b5280FF77C7F291" }
+        }
+    ],
+    "omniPools": [
+        {
+            "chainId": 13863860,
+            "address": "0xC3255E317481B95A3e61844c274dE8BAF8eDF397",
+            "oracle": "0xbBFb7cb70f84fb6fE1Cb13e42A0B71EFDe769428",
+            "generalPurpose": true,
+            "coinGeckoId": "usd-coin",
+            "tokens": [
+                { "index": 0, "address": "0xFAEb87361cB1925aFdd1967BD896F0c8FeacB890" },
+                { "index": 3, "address": "0xAf11A323741fc0670a6De095794f61eE9c52B622" },
+                { "index": 4, "address": "0xc12670ddC913eC6d551afc8cDf186B9E4eBAa832" },
+                { "index": 5, "address": "0x076Cb7BEee7D1507DE7B964c29cbC849acaD5022" },
+                { "index": 6, "address": "0x1Ac827DBaA75b2Ac5c32b746748B73a0f7B0aF7E" },
+                { "index": 8, "address": "0xf17b21B78C1422afaC2cA88886463b4C28d3D520" },
+                { "index": 11, "address": "0xc317169a336b484f65B0AB4A794bBe66a7491E83" },
+                { "index": 12, "address": "0xD67c69aBAE457729fE2c03649A7F83a2DD8eb885" },
+                { "index": 13, "address": "0xf87516b6665553D700E67a158d68bc627408Dc08" },
+                { "index": 15, "address": "0xFBe80e8C3FbFf0bC314b33d1C6185230aC319309" },
+                { "index": 16, "address": "0x6e8AE8b7735Ff7eb4145Ad881087Dc14fB494d45" },
+                { "index": 17, "address": "0x66281EE570B0E59715eEb198C0921b0728459d09" },
+                { "index": 18, "address": "0x4e7498c4db259065b73d21c81A5b41cadbEc7d4D" },
+                { "index": 19, "address": "0x23A8a10664068012C5046F32925083B5aC25aAc3" },
+                { "index": 20, "address": "0x55519D93513dD0271dd041CEe49389a1A6c7e881" },
+                { "index": 27, "address": "0xB84f68Bfa9Ba0d1Ab8C6Ffe7429951629eC9ed1c" },
+                { "index": 31, "address": "0x9D3Dbda42C15de4cF60aD3Eec78A0AA239399b1e" },
+                { "index": 33, "address": "0xcfe415238cb13029B9D574BdF635D7d7D6571e63" },
+                { "index": 35, "address": "0x7a4CC805464b69C077daBadD48841E91134B988D" },
+                { "index": 36, "address": "0x95716Ec1002Cd8999169febfCD41D647E5c2FFFf" },
+                { "index": 38, "address": "0xEB24dCb196ac5B93E1600e2dE66d07Eec13Ed243" },
+                { "index": 39, "address": "0x872b42a47519Fb1d39c2a1bf98151B85E7F73bD4" },
+                { "index": 40, "address": "0xCB4d1Cd7b9f8ff6Cf54e15eb5079EdF1587c2857" },
+                { "index": 41, "address": "0x6aa3dE76db338d04c085c4244DB6B77C0bB84C38" },
+                { "index": 42, "address": "0x55E9FF41d01bc1758C5bA6A337DCB9c34c6d1d4F" },
+                { "index": 43, "address": "0x92F6190cd4e84E7e452e69AbE51B6537b88a34E1" },
+                { "index": 44, "address": "0x35100B172df3D77cA2749EC11B7e43273857052F" },
+                { "index": 45, "address": "0xD6A8A2FD654C748FEa5A7F83426D4b671d87266e" },
+                { "index": 46, "address": "0x6342489446e71E9e66dEb7423e2BD7cb7b74Fa80" }
+            ]
+        },
+        {
+            "chainId": 13863860,
+            "address": "0x2d877Fe148dBCB056Bf71ED5232E8d580195c0f1",
+            "oracle": "0x61ab82B6Cfe17E8b242E024DE7Fc936c10e35327",
+            "generalPurpose": true,
+            "coinGeckoId": "weth",
+            "tokens": [
+                { "index": 0, "address": "0xce5CaFcf82fDb326e03378750c272efabAfb1D7f" },
+                { "index": 2, "address": "0xb8d63Ff43B72C481c8cCD77d5c03092B63C81B34" },
+                { "index": 3, "address": "0xb1691B61e8369B79e4d9fd6deC55AC31E34009ba" },
+                { "index": 4, "address": "0x3c4454B723C0144f9E30eF7cc2F419cc88051D45" },
+                { "index": 5, "address": "0x7a74C122831E1221b32162569f95Ff1d01e099dE" },
+                { "index": 7, "address": "0x7477490b64b64d9d014D4003AfB053cBf62689e1" },
+                { "index": 8, "address": "0x840531DA82E31B4Ff535Bc8F3A16f6f0C48B3861" },
+                { "index": 9, "address": "0x0C16952C588f859e797C7c9497304db0F5239c51" },
+                { "index": 10, "address": "0x7B7aD875f336ffD27A3872b243c025E60A028732" },
+                { "index": 11, "address": "0x7792FC1975f324fd3A4Cc4Ca8186087D73ffB9fc" },
+                { "index": 12, "address": "0x4C9edbc90e9006ac909ae7090C51c69ddE1B7C3b" },
+                { "index": 13, "address": "0x7520d0D46D2027745E3837103E9Eb2bb372A869D" },
+                { "index": 14, "address": "0xE7671eC0E57322D254159e0595c2F6b179038203" },
+                { "index": 17, "address": "0xf834AD6385c3CfACee18593BBdE4E65A0f29ea32" },
+                { "index": 18, "address": "0xBe535CC7270864e30851578ca0A24AA15795d35C" },
+                { "index": 19, "address": "0x9F2f60BaDE978BbEA32E4e2f282C86C0c2874fF5" },
+                { "index": 21, "address": "0x97B1c455D59373059f8fa92DEa00e7399FF3F5cC" },
+                { "index": 22, "address": "0x3c210C8b287CFdbc71c1CcF06Ee84c7926276835" },
+                { "index": 23, "address": "0x73Bbd1031ac1265eb1b2Db33372d58444B6F63e3" },
+                { "index": 24, "address": "0x3BbdE4396811f8643A3C1e98fb4CFFC74Ae01FB0" },
+                { "index": 25, "address": "0xCE1b5b011ec7Ae1A410FEf94b0A721CDbE990f8e" },
+                { "index": 26, "address": "0x3D0c6c3F1fC9A8a434f2e9f35Eaf04FEACd959ED" },
+                { "index": 28, "address": "0x3D20098E8Ed873E04f19731d96AaafFA2aC2e760" },
+                { "index": 29, "address": "0xa39662Fc62B20E07F367BA033c8A760e38bf6f31" }
+            ]
+        },
+        {
+            "chainId": 13863860,
+            "address": "0xBf084Ee3E5C73129167167Bd5DB9FE8513d8F7e0",
+            "oracle": "0x597282d7F75Cf34450395D92a087C71F597024f5",
+            "generalPurpose": false,
+            "coinGeckoId": "bitcoin",
+            "tokens": [
+                { "index": 1, "address": "0x62107978F7942650e1d78598c32228D1f4885a30" },
+                { "index": 3, "address": "0x4d58c7C43F16D7E562030DC6f7fBebC5C59c3430" },
+                { "index": 4, "address": "0x25BaD96fc7c70d1A22F99bC768db8f2B6fbfDa92" },
+                { "index": 7, "address": "0xae0d8173B888757889Ba125A7f0b43CA30DF98dC" }
+            ]
+        },
+        {
+            "chainId": 13863860,
+            "address": "0x20C54Cc697329333fe00DeD49C7dCA8c83dcE65b",
+            "oracle": "0xDC636B062AB02C51b79cFaA6C5De7B7fFeAc2717",
+            "generalPurpose": false,
+            "coinGeckoId": "g-token",
+            "tokens": [
+                { "index": 0, "address": "0x5e92d4082027aCE6202049D3c1C2607DE137F942" },
+                { "index": 1, "address": "0xe83427C242897B98441aCE3DFab8A549039B9cba" },
+                { "index": 3, "address": "0x47FFc26a7A452df343F68Cc1A66353a2e8541AC0" }
+            ]
+        },
+        {
+            "chainId": 13863860,
+            "address": "0x095B362957B3E3638AE1eb7A957f392cD3Dc3c7C",
+            "oracle": "0xCCc50a096E3078508FCb14Ac0B4DF3330C32BD96",
+            "generalPurpose": false,
+            "coinGeckoId": "binancecoin",
+            "tokens": [
+                { "index": 0, "address": "0x1b93c5FFd926F84F48F31d19AB88E6FD0B5acF19" },
+                { "index": 1, "address": "0x59D786c1eC521E522Dbd33753Ef984eF2232F4d2" }
+            ]
+        },
+        {
+            "chainId": 13863860,
+            "address": "0x3E6A3EbbC9D88ACC192221797ad90BF72d391778",
+            "oracle": "0xf02bBC9de6e443eFDf3FC41851529C2c3B9E5e0C",
+            "generalPurpose": false,
+            "coinGeckoId": "symbiosis-finance",
+            "tokens": [
+                { "index": 0, "address": "0xcd7C056b39DdFB568E451923ABEDb9B6a7Aeb885" },
+                { "index": 1, "address": "0xB0424444f1C5Ab2D7A1cbd422cBE1CA0cF425aE4" },
+                { "index": 2, "address": "0xd747F3c877Eb2736c06DD9A852480058A24e01Ce" },
+                { "index": 3, "address": "0x05157cbb1BB7bF1F982F72acCC97DCB22214fA1B" },
+                { "index": 4, "address": "0x923db084ce63aBbc581b5c9b3b0DA1c40B10d387" },
+                { "index": 5, "address": "0xD1E42b4Fdd2559e93B761c51Bb8ce644a688a78b" },
+                { "index": 6, "address": "0xd8db4fb1fEf63045A443202d506Bcf30ef404160" },
+                { "index": 7, "address": "0x3D4c7c187105621a7DC9834E79eb84bd949a8C29" }
+            ]
+        },
+        {
+            "chainId": 13863860,
+            "address": "0x0b01139C59D6bc2C8323FDbb4824e4aa5Ff4DE7C",
+            "oracle": "0x258EF63a81bade0c31c7C4ae75d2CD5332034bEE",
+            "generalPurpose": false,
+            "coinGeckoId": "apecoin",
+            "tokens": [
+                { "index": 0, "address": "0x844E02f164Ac1AB59493867a4e07BbB7b2C78f97" },
+                { "index": 1, "address": "0x3a0aB171629c940797777c9dC9691C09130F7d55" },
+                { "index": 2, "address": "0xcF463CaF51b2e30b2d253b5F10FE533C17B80331" },
+                { "index": 3, "address": "0xd288E185671ac16ad23834e3344760AeF91b3fC2" }
+            ]
+        },
+        {
+            "chainId": 13863860,
+            "address": "0xd40750043100501ea75cAc2386f23Bcf7554cB9A",
+            "oracle": "0x3930C108ae8e85aAdc0d833D2096b8778eaf4432",
+            "generalPurpose": false,
+            "coinGeckoId": "evaa-protocol",
+            "tokens": [
+                { "index": 0, "address": "0x6259bd4433f5461D4CCAbf3067DF4e7e7914a89d" },
+                { "index": 1, "address": "0x2F67Edc00CA81F4D087a1f2D041428aF6c691630" }
+            ]
+        },
+        {
+            "chainId": 13863860,
+            "address": "0x8dce34d21b3AAFEBE9BBd37bf2db32BD846Cee09",
+            "oracle": "0x4e74BC0013C04977c61fba1342aE87A97A6C32a4",
+            "generalPurpose": false,
+            "coinGeckoId": "dropee",
+            "tokens": [
+                { "index": 0, "address": "0x6243B6d8F0D20170c32a3a9B83Af8C0cDCEEf0Fa" },
+                { "index": 1, "address": "0xbf39948308153dEcD9AC80E13475C203122E5BB6" }
+            ]
         }
     ]
 }

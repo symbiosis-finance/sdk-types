@@ -1042,7 +1042,7 @@ export const config: ConfigInput = {
             ],
             filterBlockOffset: 0,
             stables: [
-                { address: '0x9328Eb759596C38a25f59028B146Fecdc3621Dfe', symbol: 'USDT' },
+                // { address: '0x9328Eb759596C38a25f59028B146Fecdc3621Dfe', symbol: 'USDT' },
                 { address: '0xB1c95672B453fBFCA2A7cc6BFA274D6419cEf681', symbol: 'EVAA' },
                 { address: '0x05414Da1c3f8bc86eB7919353Dd473aDCD96CF11', symbol: 'DROPEE' },
             ],
